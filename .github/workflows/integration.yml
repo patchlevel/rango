@@ -37,7 +37,7 @@ jobs:
                 dependencies:
                   - "locked"
                 php-version:
-                  - "8.5"
+                  - "8.6"
                 operating-system:
                   - "ubuntu-latest"
                 postgres-version:
@@ -55,7 +55,7 @@ jobs:
               uses: actions/checkout@v6
 
             - name: "Install PHP"
-              uses: "shivammathur/setup-php@2.36.0"
+              uses: "shivammathur/setup-php@2.40.0"
               with:
                   coverage: "none"
                   php-version: "${{ matrix.php-version }}"
@@ -80,7 +80,7 @@ jobs:
           dependencies:
             - "locked"
           php-version:
-            - "8.5"
+            - "8.6"
           operating-system:
             - "ubuntu-latest"
           mongodb-version:
@@ -102,7 +102,7 @@ jobs:
             mongodb-replica-set: rs0
 
         - name: "Install PHP"
-          uses: "shivammathur/setup-php@2.36.0"
+          uses: "shivammathur/setup-php@2.40.0"
           with:
             coverage: "none"
             php-version: "${{ matrix.php-version }}"
